@@ -1,0 +1,98 @@
+{
+  "youtube_titles": {
+    "valid_request": {
+      "video_description": "How To Spend Every Night - Elon Musk",
+      "search_term": "Elon Musk about sleep",
+      "tone_of_voice": "excited"
+    },
+    "test_cases": [
+      {
+        "description": "Technology review video",
+        "search_term": "tech review 2024",
+        "tone": "professional"
+      },
+      {
+        "description": "Cooking tutorial",
+        "search_term": "easy recipes",
+        "tone": "friendly"
+      }
+    ]
+  },
+  "linkedin_posts": {
+    "valid_request": {
+      "topic": "Remote work productivity tips",
+      "tone_of_voice": "professional"
+    },
+    "test_cases": [
+      {
+        "topic": "Career growth strategies",
+        "tone": "motivational"
+      },
+      {
+        "topic": "Leadership principles",
+        "tone": "professional"
+      }
+    ]
+  },
+  "instagram_captions": {
+    "valid_request": {
+      "post_description": "Beautiful sunset at the beach",
+      "tone_of_voice": "excited"
+    },
+    "test_cases": [
+      {
+        "description": "Morning workout motivation",
+        "tone": "energetic"
+      },
+      {
+        "description": "Travel adventure",
+        "tone": "adventurous"
+      }
+    ]
+  },
+  "email_subject_lines": {
+    "valid_request": {
+      "email_body": "Check out our new product launch with 50% discount",
+      "tone_of_voice": "excited"
+    },
+    "test_cases": [
+      {
+        "email_body": "Exclusive offer for our valued customers",
+        "tone": "professional"
+      },
+      {
+        "email_body": "Don't miss out on this limited time offer",
+        "tone": "urgent"
+      }
+    ]
+  },
+  "amazon_products": {
+    "valid_request": {
+      "product_name": "Wireless Bluetooth Headphones",
+      "product_characteristics": "Noise cancelling, 30hr battery, comfortable design",
+      "tone_of_voice": "professional"
+    },
+    "test_cases": [
+      {
+        "product_name": "Smart Fitness Watch",
+        "characteristics": "Heart rate monitor, GPS, waterproof",
+        "tone": "excited"
+      },
+      {
+        "product_name": "Portable Power Bank",
+        "characteristics": "20000mAh, fast charging, compact",
+        "tone": "professional"
+      }
+    ]
+  },
+  "negative_test_data": {
+    "empty_fields": {},
+    "invalid_api_key": "invalid-key-12345",
+    "special_characters": {
+      "description": "!@#$%^&*()_+{}[]|\\:;<>?,./~`"
+    },
+    "long_text": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+    }
+  }
+}
